@@ -1,0 +1,3 @@
+CUDA_VISIBLE_DEVICES=0,1  python train_mono.py -m zoedepth_rgbt -d vivid_indoor  --dataloader_type 2 --pretrained_resource="local::/SSD2/dayeon/monother_depth_vivid/checkpoints/depth_anything_vitl14.pth"  --bs 6 --config_version="vivid_outdoor" --modality "rgbtd" --epochs 30
+
+CUDA_VISIBLE_DEVICES=0,1  python train_mono.py -m zoedepth_rgbt -d vivid_outdoor  --dataloader_type 2 --pretrained_resource="local::/SSD2/dayeon/monother_depth_vivid/checkpoints/depth_anything_vitl14.pth"  --bs 6 --config_version="vivid_outdoor" --modality "rgbtd" --epochs 10

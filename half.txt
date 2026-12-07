@@ -1,0 +1,12 @@
+[2026-11-29 15:54:51] test_day  ckpt=ZoeDepthDualv1_24-Nov_16-26-f0bc547a328c_best.pt
+a1 | a2 | a3 | abs_rel | rmse | log_10 | rmse_log | silog | sq_rel
+0.95877 | 0.99136 | 0.99679 | 0.06400 | 3.14925 | 0.02895 | 0.10692 | 10.01979 | 0.30385
+
+[2026-11-29 16:54:51] test_night  ckpt=ZoeDepthDualv1_24-Nov_16-26-f0bc547a328c_best.pt
+a1 | a2 | a3 | abs_rel | rmse | log_10 | rmse_log | silog | sq_rel
+0.92806 | 0.99103 | 0.99796 | 0.08476 | 3.14937 | 0.03642 | 0.11803 | 10.87106 | 0.36866
+
+[2026-11-29 17:59:23] test_rainy  ckpt=ZoeDepthDualv1_24-Nov_16-26-f0bc547a328c_best.pt
+a1 | a2 | a3 | abs_rel | rmse | log_10 | rmse_log | silog | sq_rel
+0.88995 | 0.97274 | 0.98701 | 0.10461 | 4.55763 | 0.04899 | 0.17289 | 15.88932 | 0.70310
+
